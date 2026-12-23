@@ -11,6 +11,7 @@ Wix site. No build step; plain HTML, CSS and a small script.
 | `theriseofsuperintelligence/` | **Read Online**: the Heyzine flipbook, same URL path as on Wix |
 | `flags/` | **Flags of Freedom**: the essay page with the interactive Flourish map |
 | `atlas/` | **Flags of Freedom Atlas**: the interactive world map of insights (`atlas/app.html` is the map app) |
+| `r/landscape/` | **A Landscape of Consciousness**: opens with a password. The page is stored encrypted and the file is generated, so don't edit it by hand |
 | `riseofsi/` | Forwards to the book on Amazon, as the Wix redirect did |
 | `img/`, `fonts/` | Images, videos and fonts for the pages above |
 | `redesign/` | Share page for the three redesign directions (was the root page) |
